@@ -1,31 +1,31 @@
 {
-  "updatedAt": "2026-12-21T16:46:33",
+  "updatedAt": "2026-12-22T14:53:37",
   "indices": [
     {
       "name": "KOSPI",
-      "value": 5290.34,
-      "change": 2.72
+      "value": 5173.41,
+      "change": -2.21
     },
     {
       "name": "KOSDAQ",
-      "value": 759.19,
-      "change": 1.64
+      "value": 744.27,
+      "change": -1.97
     },
     {
       "name": "S&P 500",
-      "value": 7329.46,
-      "change": 0.39
+      "value": 7305.36,
+      "change": -0.6
     },
     {
       "name": "NASDAQ",
-      "value": 24923.84,
-      "change": 0.14
+      "value": 24706.1,
+      "change": -1.24
     }
   ],
   "fx": {
     "name": "USD/KRW",
-    "value": 1334.54,
-    "change": -0.32
+    "value": 1338.18,
+    "change": -0.31
   },
   "stocks": [
     {
@@ -33,19 +33,19 @@
       "name": "삼성전자",
       "code": "005930",
       "logo": "삼전",
-      "price": 186200.0,
-      "change": 4.72,
-      "prevClose": 177800.0,
+      "price": 177600.0,
+      "change": -4.62,
+      "prevClose": 186200.0,
       "trend": [
-        0.964,
-        0.9409,
-        0.9237,
-        0.9388,
-        0.971,
-        0.9549,
+        0.9865,
+        0.9685,
+        0.9842,
+        1.018,
+        1.0011,
+        1.0484,
         1.0
       ],
-      "volume": 19796450,
+      "volume": 14124846,
       "reasons": []
     },
     {
@@ -53,19 +53,19 @@
       "name": "SK하이닉스",
       "code": "000660",
       "logo": "SK",
-      "price": 1247000.0,
-      "change": 1.88,
-      "prevClose": 1224000.0,
+      "price": 1170000.0,
+      "change": -6.17,
+      "prevClose": 1247000.0,
       "trend": [
-        0.9575,
-        0.9519,
-        0.9222,
-        0.9455,
-        0.9984,
-        0.9816,
+        1.0145,
+        0.9829,
+        1.0077,
+        1.0641,
+        1.0462,
+        1.0658,
         1.0
       ],
-      "volume": 2269960,
+      "volume": 1761304,
       "reasons": []
     },
     {
@@ -73,19 +73,19 @@
       "name": "삼성전기",
       "code": "009150",
       "logo": "전기",
-      "price": 1002000.0,
-      "change": 2.24,
-      "prevClose": 980000.0,
+      "price": 931000.0,
+      "change": -7.09,
+      "prevClose": 1002000.0,
       "trend": [
-        0.9132,
-        0.9052,
-        0.9052,
-        0.9521,
-        0.992,
-        0.978,
+        0.9742,
+        0.9742,
+        1.0247,
+        1.0677,
+        1.0526,
+        1.0763,
         1.0
       ],
-      "volume": 437571,
+      "volume": 365673,
       "reasons": []
     },
     {
@@ -93,19 +93,19 @@
       "name": "NVIDIA",
       "code": "NVDA",
       "logo": "NV",
-      "price": 141.55,
-      "change": 0.23,
-      "prevClose": 141.22,
+      "price": 135.49,
+      "change": -4.21,
+      "prevClose": 141.44,
       "trend": [
-        0.901,
-        0.8733,
-        0.8422,
-        0.8709,
-        0.9733,
-        0.9977,
+        0.9124,
+        0.8799,
+        0.9099,
+        1.0168,
+        1.0423,
+        1.0439,
         1.0
       ],
-      "volume": 121646049,
+      "volume": 51161558,
       "reasons": []
     },
     {
@@ -113,19 +113,19 @@
       "name": "Intel",
       "code": "INTC",
       "logo": "INTC",
-      "price": 57.63,
-      "change": -1.99,
-      "prevClose": 58.8,
+      "price": 55.72,
+      "change": -5.88,
+      "prevClose": 59.2,
       "trend": [
-        0.9483,
-        0.8999,
-        0.8905,
-        0.9309,
-        1.0167,
-        1.0203,
+        0.9307,
+        0.921,
+        0.9628,
+        1.0515,
+        1.0553,
+        1.0625,
         1.0
       ],
-      "volume": 33795966,
+      "volume": 17612368,
       "reasons": []
     },
     {
@@ -133,70 +133,70 @@
       "name": "Micron",
       "code": "MU",
       "logo": "MU",
-      "price": 796.07,
-      "change": -1.28,
-      "prevClose": 806.37,
+      "price": 759.57,
+      "change": -5.05,
+      "prevClose": 800.0,
       "trend": [
-        0.9506,
-        0.9291,
-        0.9337,
-        1.0072,
-        1.0801,
-        1.0129,
+        0.9738,
+        0.9785,
+        1.0556,
+        1.132,
+        1.0616,
+        1.0532,
         1.0
       ],
-      "volume": 15221652,
+      "volume": 6939715,
       "reasons": []
     }
   ],
   "news": [
     {
       "tag": "한국",
-      "text": "[증시-마감] 코스피, 2.7% 상승…외인은 12거래일째 '팔자'",
-      "impact": "pos",
-      "published": "Mon, 21 Dec 2026 06:53:10 GMT"
+      "text": "[그래픽] SK하이닉스, 미국 실리콘밸리에 테스트용 데이터센터 구축",
+      "impact": "neutral",
+      "published": "Tue, 22 Dec 2026 11:13:17 GMT"
     },
     {
       "tag": "한국",
-      "text": "삼성전자, 수출 호조에 4.2% 급등…SK하이닉스도 1.8%↑(종합)",
-      "impact": "pos",
-      "published": "Mon, 21 Dec 2026 06:52:40 GMT"
+      "text": "美 하원도 대중국 반도체 수출 통제‥삼전·닉스 3~5%대 하락",
+      "impact": "neg",
+      "published": "Tue, 22 Dec 2026 11:13:29 GMT"
     },
     {
       "tag": "한국",
-      "text": "삼전 4% 뛰고 현대차 15% 급등…코스피 5300 코앞, 산타랠리 시작됐나",
+      "text": "美하원도 반도체 수출통제 법안 만장일치 가결…삼전닉스 영향권",
       "impact": "neutral",
-      "published": "Mon, 21 Dec 2026 08:21:41 GMT"
+      "published": "Mon, 21 Dec 2026 21:46:09 GMT"
     },
     {
       "tag": "한국",
-      "text": "코스피 2.7% 올라 5,290 마감…코스닥도 1.6%↑",
+      "text": "KAIST IDEC 개최 '제2회 시스템반도체설계 챌린지' 성료",
       "impact": "neutral",
-      "published": "Mon, 21 Dec 2026 06:43:00 GMT"
+      "published": "Tue, 22 Dec 2026 12:25:12 GMT"
     },
     {
       "tag": "미국",
-      "text": "[단독] 서학개미, 25년간 쉬지않고 미국주식 샀더니…1000조원 큰손됐다",
-      "impact": "neutral",
-      "published": "Mon, 21 Dec 2026 08:36:44 GMT"
+      "text": "'엔비디아 스캔들' 이후...미 의회, AI 반도체 수출 규제 법안 통과",
+      "impact": "neg",
+      "published": "Tue, 22 Dec 2026 03:01:31 GMT"
     },
     {
       "tag": "미국",
-      "text": "NIA, 국내 최초 엔비디아 ARC-PRO 기반 AI-RAN 실증망 가동…피지컬 AI 검증 가속화",
+      "text": "인텔, 中서 AI GPU 200만개 구매 약정 확보... 엔비디아 대체재로 부상",
       "impact": "neutral",
-      "published": "Mon, 21 Dec 2026 09:56:27 GMT"
+      "published": "Tue, 22 Dec 2026 12:37:52 GMT"
     },
     {
       "tag": "미국",
-      "text": "싱가포르, ’엔비디아 칩 밀반출’ 메가스피드 재조사 착수",
+      "text": "엔비디아, 휴머노이드 보행·물체 조작 통합 AI 기술 ‘슈퍼소닉’ 공개",
       "impact": "neutral",
-      "published": "Mon, 21 Dec 2026 05:44:00 GMT"
+      "published": "Tue, 22 Dec 2026 12:09:14 GMT"
     },
     {
       "tag": "미국",
-      "text": "앤트로픽, 나스닥 100 지수 편입…지수 비중 2% 안팎 예상",
+      "text": "'황 사태' 엔비디아에 주주 반격…\"이사 해임 쉽게\" 압박",
       "impact": "neutral",
-      "published": "Mon, 21 Dec 2026 15:23:50 GMT"
+      "published": "Tue, 22 Dec 2026 01:09:55 GMT"
     },
     {
       "tag": "전쟁",
