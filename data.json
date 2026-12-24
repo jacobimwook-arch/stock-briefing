@@ -1,31 +1,31 @@
 {
-  "updatedAt": "2026-12-23T14:45:01",
+  "updatedAt": "2026-12-24T14:45:30",
   "indices": [
     {
       "name": "KOSPI",
-      "value": 5223.44,
-      "change": 0.97
+      "value": 5248.66,
+      "change": 0.48
     },
     {
       "name": "KOSDAQ",
-      "value": 740.53,
-      "change": -0.5
+      "value": 736.07,
+      "change": -0.6
     },
     {
       "name": "S&P 500",
-      "value": 7347.04,
-      "change": -0.03
+      "value": 7418.86,
+      "change": 0.55
     },
     {
       "name": "NASDAQ",
-      "value": 24869.31,
-      "change": -0.59
+      "value": 25191.15,
+      "change": 0.65
     }
   ],
   "fx": {
     "name": "USD/KRW",
-    "value": 1339.27,
-    "change": 0.58
+    "value": 1334.22,
+    "change": -0.16
   },
   "stocks": [
     {
@@ -33,19 +33,19 @@
       "name": "삼성전자",
       "code": "005930",
       "logo": "삼전",
-      "price": 182300.0,
-      "change": 2.65,
-      "prevClose": 177600.0,
+      "price": 183900.0,
+      "change": 0.88,
+      "prevClose": 182300.0,
       "trend": [
-        0.9435,
-        0.9589,
-        0.9918,
-        0.9753,
-        1.0214,
-        0.9742,
+        0.9505,
+        0.9831,
+        0.9668,
+        1.0125,
+        0.9657,
+        0.9913,
         1.0
       ],
-      "volume": 15976180,
+      "volume": 11735250,
       "reasons": []
     },
     {
@@ -53,19 +53,19 @@
       "name": "SK하이닉스",
       "code": "000660",
       "logo": "SK",
-      "price": 1187000.0,
-      "change": 1.45,
-      "prevClose": 1170000.0,
+      "price": 1175000.0,
+      "change": -1.01,
+      "prevClose": 1187000.0,
       "trend": [
-        0.9688,
-        0.9933,
-        1.0489,
-        1.0312,
-        1.0505,
-        0.9857,
+        1.0034,
+        1.0596,
+        1.0417,
+        1.0613,
+        0.9957,
+        1.0102,
         1.0
       ],
-      "volume": 1680083,
+      "volume": 1819439,
       "reasons": []
     },
     {
@@ -73,19 +73,19 @@
       "name": "삼성전기",
       "code": "009150",
       "logo": "전기",
-      "price": 936000.0,
-      "change": 0.54,
-      "prevClose": 931000.0,
+      "price": 932000.0,
+      "change": -0.43,
+      "prevClose": 936000.0,
       "trend": [
-        0.969,
-        1.0192,
-        1.062,
-        1.047,
-        1.0705,
-        0.9947,
+        1.0236,
+        1.0665,
+        1.0515,
+        1.0751,
+        0.9989,
+        1.0043,
         1.0
       ],
-      "volume": 454056,
+      "volume": 243159,
       "reasons": []
     },
     {
@@ -93,19 +93,19 @@
       "name": "NVIDIA",
       "code": "NVDA",
       "logo": "NV",
-      "price": 136.15,
-      "change": -3.74,
-      "prevClose": 141.44,
+      "price": 142.05,
+      "change": 0.88,
+      "prevClose": 140.81,
       "trend": [
-        0.9079,
-        0.8756,
-        0.9054,
-        1.0119,
-        1.0372,
-        1.0388,
+        0.8679,
+        0.9699,
+        0.9942,
+        0.9957,
+        0.9499,
+        0.9913,
         1.0
       ],
-      "volume": 28409648,
+      "volume": 22128357,
       "reasons": []
     },
     {
@@ -113,19 +113,19 @@
       "name": "Intel",
       "code": "INTC",
       "logo": "INTC",
-      "price": 56.19,
-      "change": -5.09,
-      "prevClose": 59.2,
+      "price": 57.71,
+      "change": -0.51,
+      "prevClose": 58.0,
       "trend": [
-        0.923,
-        0.9134,
-        0.9549,
-        1.0428,
-        1.0465,
-        1.0537,
+        0.9297,
+        1.0153,
+        1.019,
+        1.0259,
+        0.9855,
+        1.0051,
         1.0
       ],
-      "volume": 8325829,
+      "volume": 5624174,
       "reasons": []
     },
     {
@@ -133,70 +133,142 @@
       "name": "Micron",
       "code": "MU",
       "logo": "MU",
-      "price": 773.08,
-      "change": -3.37,
-      "prevClose": 800.0,
+      "price": 775.58,
+      "change": 0.59,
+      "prevClose": 771.03,
       "trend": [
-        0.9568,
-        0.9614,
-        1.0371,
-        1.1122,
-        1.0431,
-        1.0348,
+        1.0338,
+        1.1086,
+        1.0397,
+        1.0315,
+        0.9979,
+        0.9941,
         1.0
       ],
-      "volume": 3581891,
+      "volume": 3418262,
+      "reasons": []
+    },
+    {
+      "group": "kospi_top",
+      "name": "삼성전자",
+      "code": "005930",
+      "logo": "삼성",
+      "price": 183700.0,
+      "change": 1.6,
+      "prevClose": 183700.0,
+      "trend": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "volume": 12222643,
+      "reasons": []
+    },
+    {
+      "group": "kospi_top",
+      "name": "DB",
+      "code": "012030",
+      "logo": "DB",
+      "price": 2635.0,
+      "change": 7.99,
+      "prevClose": 2635.0,
+      "trend": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "volume": 9382722,
+      "reasons": []
+    },
+    {
+      "group": "kospi_top",
+      "name": "비에이치",
+      "code": "090460",
+      "logo": "비에",
+      "price": 19900.0,
+      "change": 22.76,
+      "prevClose": 19900.0,
+      "trend": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "volume": 6330381,
       "reasons": []
     }
   ],
   "news": [
     {
       "tag": "한국",
-      "text": "삼성·SK하이닉스도 긴장…반도체 가스조절기가 뭐길래",
-      "impact": "neg",
-      "published": "Tue, 22 Dec 2026 22:00:04 GMT"
-    },
-    {
-      "tag": "한국",
-      "text": "SK하이닉스, 서울 강남 옛 르메르디앙호텔 부지 인수…사옥 건립 추진",
+      "text": "삼성-SK, 日 업체와 특허도 공유한다…깊어지는 반도체 기술 동맹",
       "impact": "neutral",
-      "published": "Wed, 23 Dec 2026 11:18:06 GMT"
+      "published": "Thu, 24 Dec 2026 07:59:54 GMT"
     },
     {
       "tag": "한국",
-      "text": "\"中, 美 반도체 규제 강화에 '희토류 수출통제' 보복 검토\"",
-      "impact": "neg",
-      "published": "Wed, 23 Dec 2026 10:14:10 GMT"
-    },
-    {
-      "tag": "한국",
-      "text": "미래기금 투자 개시…코스피 5,220선 안착",
+      "text": "브로드컴, 삼성전기 반도체 유리기판에 첫 합격점 '신뢰성 인정'",
       "impact": "neutral",
-      "published": "Wed, 23 Dec 2026 14:04:00 GMT"
+      "published": "Thu, 24 Dec 2026 03:50:56 GMT"
+    },
+    {
+      "tag": "한국",
+      "text": "반도체 투자심리 개선…코스피, 5,246에 장마감",
+      "impact": "neutral",
+      "published": "Thu, 24 Dec 2026 10:02:00 GMT"
+    },
+    {
+      "tag": "한국",
+      "text": "[특징주] 삼전·닉스, 트럼프 반도체 수출통제 제동에 상승 마감(종합)",
+      "impact": "pos",
+      "published": "Thu, 24 Dec 2026 07:16:57 GMT"
+    },
+    {
+      "tag": "미국",
+      "text": "\"스페이스X, 내년 엔비디아칩 334조원 구매\"",
+      "impact": "neutral",
+      "published": "Wed, 23 Dec 2026 21:20:44 GMT"
+    },
+    {
+      "tag": "미국",
+      "text": "월가 전문가 \"엔비디아 75달러까지 추락 가능…S&P500도 신저점 경고\"",
+      "impact": "neutral",
+      "published": "Wed, 23 Dec 2026 23:20:50 GMT"
+    },
+    {
+      "tag": "미국",
+      "text": "트럼프 \"美 최대 문제는 중국이 아니라 연준\"",
+      "impact": "neutral",
+      "published": "Thu, 24 Dec 2026 12:33:00 GMT"
+    },
+    {
+      "tag": "미국",
+      "text": "싱가포르 검찰, '엔비디아 칩 中 밀반입' 메가스피드 기소 예정",
+      "impact": "neutral",
+      "published": "Thu, 24 Dec 2026 09:44:28 GMT"
     },
     {
       "tag": "전쟁",
-      "text": "유럽·중동 등 8개국 외교장관 베를린 회동…이란 전쟁 종식·호르무즈 해협 정상화 논의",
-      "impact": "neg",
-      "published": "Fri, 18 Dec 2026 04:58:46 GMT"
+      "text": "중동 종전 뒤 원유 쏟아진다…월가 \"내년 말 유가 75달러\"",
+      "impact": "neutral",
+      "published": "Thu, 24 Dec 2026 09:03:58 GMT"
     },
     {
       "tag": "전쟁",
       "text": "유가에 가장 큰 영향을 미치는 전쟁은 이란전? 아니면 우크라이나전?",
       "impact": "neg",
       "published": "Tue, 13 Oct 2026 07:00:00 GMT"
-    },
-    {
-      "tag": "전쟁",
-      "text": "중동 유조선 공격에 유가 4% 상승",
-      "impact": "pos",
-      "published": "Fri, 18 Dec 2026 05:40:00 GMT"
-    },
-    {
-      "tag": "전쟁",
-      "text": "골드만삭스, 유가 전망 상향…\"전쟁으로 공급 차질 우려 커져\"",
-      "impact": "neg",
-      "published": "Mon, 02 Nov 2026 08:00:00 GMT"
     }
   ],
   "summary": ""
