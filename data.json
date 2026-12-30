@@ -1,31 +1,31 @@
 {
-  "updatedAt": "2026-12-29T15:42:32",
+  "updatedAt": "2026-12-30T14:58:21",
   "indices": [
     {
       "name": "KOSPI",
-      "value": 5238.44,
-      "change": 1.93
+      "value": 5177.8,
+      "change": -1.16
     },
     {
       "name": "KOSDAQ",
-      "value": 761.8,
-      "change": 3.27
+      "value": 779.11,
+      "change": 2.27
     },
     {
       "name": "S&P 500",
-      "value": 7404.27,
-      "change": -0.2
+      "value": 7392.86,
+      "change": -0.01
     },
     {
       "name": "NASDAQ",
-      "value": 25075.92,
-      "change": -0.06
+      "value": 24967.67,
+      "change": 0.13
     }
   ],
   "fx": {
     "name": "USD/KRW",
-    "value": 1331.28,
-    "change": -0.15
+    "value": 1333.48,
+    "change": -0.27
   },
   "stocks": [
     {
@@ -33,19 +33,19 @@
       "name": "삼성전자",
       "code": "005930",
       "logo": "삼전",
-      "price": 180400.0,
-      "change": 0.73,
-      "prevClose": 179100.0,
+      "price": 176500.0,
+      "change": -2.16,
+      "prevClose": 180400.0,
       "trend": [
-        0.9856,
-        1.0322,
-        0.9845,
-        1.0105,
-        1.0194,
-        0.9928,
+        1.055,
+        1.0062,
+        1.0329,
+        1.0419,
+        1.0147,
+        1.0221,
         1.0
       ],
-      "volume": 14275270,
+      "volume": 10969439,
       "reasons": []
     },
     {
@@ -53,19 +53,19 @@
       "name": "SK하이닉스",
       "code": "000660",
       "logo": "SK",
-      "price": 1156000.0,
-      "change": 3.31,
-      "prevClose": 1119000.0,
+      "price": 1129000.0,
+      "change": -2.34,
+      "prevClose": 1156000.0,
       "trend": [
-        1.0588,
-        1.0787,
-        1.0121,
-        1.0268,
-        1.0164,
-        0.968,
+        1.1045,
+        1.0363,
+        1.0514,
+        1.0407,
+        0.9911,
+        1.0239,
         1.0
       ],
-      "volume": 2160788,
+      "volume": 1543521,
       "reasons": []
     },
     {
@@ -73,19 +73,19 @@
       "name": "삼성전기",
       "code": "009150",
       "logo": "전기",
-      "price": 919000.0,
-      "change": 2.22,
-      "prevClose": 899000.0,
+      "price": 887000.0,
+      "change": -3.48,
+      "prevClose": 919000.0,
       "trend": [
-        1.0664,
-        1.0903,
-        1.0131,
-        1.0185,
-        1.0141,
-        0.9782,
+        1.1297,
+        1.0496,
+        1.0552,
+        1.0507,
+        1.0135,
+        1.0361,
         1.0
       ],
-      "volume": 465450,
+      "volume": 533297,
       "reasons": []
     },
     {
@@ -93,19 +93,19 @@
       "name": "NVIDIA",
       "code": "NVDA",
       "logo": "NV",
-      "price": 141.71,
-      "change": -0.1,
-      "prevClose": 141.85,
+      "price": 138.72,
+      "change": -0.99,
+      "prevClose": 140.11,
       "trend": [
-        0.9965,
-        0.9981,
-        0.9522,
-        0.9936,
-        1.0008,
-        1.001,
+        1.0196,
+        0.9727,
+        1.0151,
+        1.0224,
+        1.0226,
+        1.01,
         1.0
       ],
-      "volume": 44048419,
+      "volume": 29135118,
       "reasons": []
     },
     {
@@ -113,19 +113,19 @@
       "name": "Intel",
       "code": "INTC",
       "logo": "INTC",
-      "price": 57.85,
-      "change": -1.01,
-      "prevClose": 58.44,
+      "price": 57.94,
+      "change": 0.76,
+      "prevClose": 57.5,
       "trend": [
-        1.0164,
-        1.0233,
-        0.983,
-        1.0026,
-        0.9865,
-        1.0102,
+        1.0218,
+        0.9816,
+        1.0011,
+        0.9851,
+        1.0087,
+        0.9925,
         1.0
       ],
-      "volume": 15750905,
+      "volume": 8705413,
       "reasons": []
     },
     {
@@ -133,59 +133,19 @@
       "name": "Micron",
       "code": "MU",
       "logo": "MU",
-      "price": 728.6,
-      "change": -2.37,
-      "prevClose": 746.26,
+      "price": 715.5,
+      "change": 0.44,
+      "prevClose": 712.35,
       "trend": [
-        1.1065,
-        1.0978,
-        1.062,
-        1.058,
-        1.0431,
-        1.0242,
+        1.1179,
+        1.0814,
+        1.0774,
+        1.0623,
+        1.043,
+        0.9956,
         1.0
       ],
-      "volume": 7887500,
-      "reasons": []
-    },
-    {
-      "group": "kospi_top",
-      "name": "삼성전자",
-      "code": "005930",
-      "logo": "삼성",
-      "price": 181100.0,
-      "change": 1.34,
-      "prevClose": 181100.0,
-      "trend": [
-        1.0,
-        1.0,
-        1.0,
-        1.0,
-        1.0,
-        1.0,
-        1.0
-      ],
-      "volume": 14275270,
-      "reasons": []
-    },
-    {
-      "group": "kospi_top",
-      "name": "한화솔루션",
-      "code": "009830",
-      "logo": "한화",
-      "price": 27200.0,
-      "change": 19.82,
-      "prevClose": 27200.0,
-      "trend": [
-        1.0,
-        1.0,
-        1.0,
-        1.0,
-        1.0,
-        1.0,
-        1.0
-      ],
-      "volume": 13345702,
+      "volume": 4532239,
       "reasons": []
     },
     {
@@ -193,9 +153,9 @@
       "name": "범양건영",
       "code": "002410",
       "logo": "범양",
-      "price": 42.0,
-      "change": -33.33,
-      "prevClose": 42.0,
+      "price": 29.0,
+      "change": -30.95,
+      "prevClose": 29.0,
       "trend": [
         1.0,
         1.0,
@@ -205,34 +165,92 @@
         1.0,
         1.0
       ],
-      "volume": 12316430,
+      "volume": 16937707,
+      "reasons": []
+    },
+    {
+      "group": "kospi_top",
+      "name": "삼성전자",
+      "code": "005930",
+      "logo": "삼성",
+      "price": 176100.0,
+      "change": -2.76,
+      "prevClose": 176100.0,
+      "trend": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "volume": 11050802,
+      "reasons": []
+    },
+    {
+      "group": "kospi_top",
+      "name": "한화솔루션",
+      "code": "009830",
+      "logo": "한화",
+      "price": 27300.0,
+      "change": 0.37,
+      "prevClose": 27300.0,
+      "trend": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "volume": 4339667,
       "reasons": []
     }
   ],
   "news": [
     {
       "tag": "한국",
-      "text": "쿠바 공습보다 무서운 양도소득세…코스피 상승의 원동력으로",
+      "text": "코스피, 올해 5177로 마감‥연간 상승률 22.9%",
       "impact": "pos",
-      "published": "Tue, 29 Dec 2026 07:56:10 GMT"
+      "published": "Wed, 30 Dec 2026 07:22:39 GMT"
     },
     {
       "tag": "한국",
-      "text": "배당락일임에도 선방…코스피 1.93%, 코스닥 3.27% 상승(종합)",
-      "impact": "pos",
-      "published": "Tue, 29 Dec 2026 07:34:20 GMT"
-    },
-    {
-      "tag": "한국",
-      "text": "’쿠바 공습’에도 코스피 훈풍…코스닥도 상승 마감",
-      "impact": "pos",
-      "published": "Tue, 29 Dec 2026 07:59:00 GMT"
-    },
-    {
-      "tag": "한국",
-      "text": "[2026년 국내 10대뉴스] 반도체 초호황… 삼성전자·SK하이닉스 최대 실적",
+      "text": "“없어서 못 팔았다”…AI가 바꿔놓은 반도체 산업 [2026 반도체 결산]",
       "impact": "neutral",
-      "published": "Tue, 29 Dec 2026 08:00:00 GMT"
+      "published": "Wed, 30 Dec 2026 05:31:38 GMT"
+    },
+    {
+      "tag": "한국",
+      "text": "올해 수익률 1위는 원유…코스피, 급등락에도 주요국중 최고수준",
+      "impact": "neutral",
+      "published": "Wed, 30 Dec 2026 08:48:36 GMT"
+    },
+    {
+      "tag": "한국",
+      "text": "코스피 1%대 하락 마감…코스닥 사흘 연속 강세",
+      "impact": "neutral",
+      "published": "Wed, 30 Dec 2026 07:59:00 GMT"
+    },
+    {
+      "tag": "미국",
+      "text": "엔비디아 독주 흔들리나...고객사 이탈 조짐·쿠다 장벽 약화",
+      "impact": "neutral",
+      "published": "Wed, 30 Dec 2026 02:11:22 GMT"
+    },
+    {
+      "tag": "미국",
+      "text": "엔비디아 눈치 보던 큰손들 '돌변'…독주 위협할 적수 등장",
+      "impact": "neutral",
+      "published": "Wed, 30 Dec 2026 01:52:13 GMT"
+    },
+    {
+      "tag": "미국",
+      "text": "‘엔비디아 천하’에 균열…“내년 구글 AI 반도체 생산량 엔비디아 맞먹어”",
+      "impact": "neutral",
+      "published": "Wed, 30 Dec 2026 01:08:00 GMT"
     },
     {
       "tag": "미국",
@@ -241,34 +259,16 @@
       "published": "Mon, 28 Dec 2026 07:29:00 GMT"
     },
     {
-      "tag": "미국",
-      "text": "트럼프 \"中·러 아닌 연준이 가장 크고 위험한 적\"",
-      "impact": "neutral",
-      "published": "Mon, 28 Dec 2026 23:30:35 GMT"
-    },
-    {
-      "tag": "미국",
-      "text": "트럼프 \"중·러 아닌 연준이 가장 크고 위험한 적\"",
-      "impact": "neutral",
-      "published": "Tue, 29 Dec 2026 00:14:22 GMT"
-    },
-    {
-      "tag": "미국",
-      "text": "엔비디아에 지금 1000달러 투자하면 2030년엔 얼마?",
-      "impact": "neutral",
-      "published": "Tue, 29 Dec 2026 01:00:04 GMT"
+      "tag": "전쟁",
+      "text": "트럼프 \"유가 오를 줄 알았지만 중동전쟁 자랑스럽다\"...다음주 아이젠코트와 논의",
+      "impact": "neg",
+      "published": "Wed, 16 Dec 2026 08:00:00 GMT"
     },
     {
       "tag": "전쟁",
       "text": "중동 종전 뒤 원유 쏟아진다…월가 \"내년 말 유가 75달러\"",
       "impact": "neutral",
       "published": "Thu, 24 Dec 2026 09:03:58 GMT"
-    },
-    {
-      "tag": "전쟁",
-      "text": "유가에 가장 큰 영향을 미치는 전쟁은 이란전? 아니면 우크라이나전?",
-      "impact": "neg",
-      "published": "Tue, 13 Oct 2026 07:00:00 GMT"
     }
   ],
   "summary": ""
